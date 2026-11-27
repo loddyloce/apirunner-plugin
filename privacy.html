@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策 Privacy Policy｜API Runner</title>
+<style>
+  body { margin: 0; background: #ffffff; color: #222222; font-family: -apple-system, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif; line-height: 1.7; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.6rem; margin: 0 0 8px; }
+  h2 { font-size: 1.2rem; margin: 28px 0 8px; border-bottom: 1px solid #dddddd; padding-bottom: 4px; }
+  a { color: #0b57d0; }
+  ul { padding-left: 1.4em; }
+  li { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { border: 1px solid #cccccc; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f3f3f3; }
+  .note { color: #555555; font-size: 0.95rem; }
+  .todo { background: #fff3b0; padding: 0 4px; }
+  hr { border: 0; border-top: 2px solid #999999; margin: 48px 0 24px; }
+  code { background: #f3f3f3; padding: 0 3px; word-break: break-all; }
+  @media (max-width: 600px) { table { font-size: 0.85rem; } }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">回首頁 / Home</a>　｜　<a href="#en">Jump to English</a></p>
+
+  <section lang="zh-Hant" id="zh">
+    <h1>隱私權政策</h1>
+    <p class="note">適用對象：Chrome 外掛「API Runner」（以下簡稱「本外掛」）<br>生效日期：2026-11-27</p>
+
+    <h2>1. 本外掛處理哪些資料</h2>
+    <p>本外掛處理的資料都是使用者自己輸入、匯入或設定的內容，或使用者按下功能後才產生的內容：</p>
+    <ul>
+      <li>Collection：資料夾、請求（網址、方法、參數、標頭、授權、Body、腳本、說明）與使用者另存的回應範例（狀態、標頭、內文）。</li>
+      <li>環境變數、全域變數與 Collection 變數：包含使用者標為「機密」的變數。機密變數的值同樣存在本機，只在畫面表格、Console、Code snippet 與說明文件中遮罩顯示。</li>
+      <li>History：送出過的請求紀錄（方法、網址、狀態碼、耗時、大小、請求內容），最多 500 筆；不儲存回應內容。使用者按「擷取」時記錄到的瀏覽器請求（方法、網址、請求標頭、表單或文字內容）也存在這裡，標頭可能包含該請求帶有的 Cookie 或授權資訊。</li>
+      <li>Runner 設定：要執行的請求、迭代次數、間隔，以及使用者掛上的 CSV 或 JSON 資料檔內容。</li>
+      <li>回應與執行結果：回應顯示在畫面上，只存在目前頁面的記憶體；只有使用者按「存為範例」時才存入 Collection。</li>
+      <li>Cookie：使用者在 Cookie 管理或回應的 Cookies 分頁看到的，是瀏覽器本身保存的 cookie；外掛只讀取、並在使用者操作時新增、修改或刪除，不另外複製保存。</li>
+      <li>設定與工作區：主題、側邊欄寬度、目前開啟的分頁、目前選用的環境等介面狀態。</li>
+      <li>備份與匯出檔：使用者按匯出或備份時產生的檔案，存在使用者自己選擇的位置。</li>
+    </ul>
+    <p>本外掛不要求使用者註冊帳號，不讀取電子郵件、姓名、聯絡人、瀏覽紀錄或網頁內容；唯一的例外是使用者主動開啟「擷取」或「開網頁並等待」時，依第 5 節所述讀取請求資訊或網址。</p>
+
+    <h2>2. 使用目的</h2>
+    <p>這些資料只用來提供外掛本身的功能：編輯並送出使用者設定的請求、整理 Collection 與變數、批次執行、顯示回應與 Cookie，以及匯入、匯出與備份。</p>
+
+    <h2>3. 資料存放位置</h2>
+    <table>
+      <thead><tr><th>位置</th><th>內容</th><th>說明</th></tr></thead>
+      <tbody>
+        <tr><td>使用者的瀏覽器本機（<code>chrome.storage.local</code>）</td><td>第 1 節所列的 Collection、變數、History、Runner 設定、設定與工作區</td><td>外掛的資料一律存在這裡。外掛有申請 <code>unlimitedStorage</code>，是因為資料量大時可能超過預設容量。資料以一般方式存放在使用者的 Chrome 設定檔內，本外掛不另外加密；若電腦由多人共用，請留意其他人是否能開啟你的 Chrome 設定檔。</td></tr>
+        <tr><td>使用者自己選擇的位置</td><td>備份、匯出檔、另存的回應內容、說明文件、Runner 結果</td><td>由瀏覽器的下載功能存檔，由使用者自行保管。備份與匯出預設包含機密變數的值；環境、全域變數、Collection 與備份都另有「不含機密值」的匯出選項。</td></tr>
+        <tr><td>瀏覽器自己的 Cookie 存放區</td><td>各網站的 cookie</td><td>這是瀏覽器本身的資料，不是外掛的資料；外掛只在使用者操作時讀寫。</td></tr>
+      </tbody>
+    </table>
+    <p>本外掛沒有使用 Chrome 同步（<code>chrome.storage.sync</code>），也沒有使用任何雲端儲存；資料不會自動同步到其他電腦。</p>
+
+    <h2>4. 網路連線與開發者不蒐集資料</h2>
+    <ul>
+      <li>開發者沒有自己的伺服器，本外掛不會把資料傳送到開發者或任何第三方的伺服器。</li>
+      <li>本外掛發出的網路請求，只有使用者自己建立並按下送出（或在 Runner 中執行、或使用者的腳本以 <code>pm.sendRequest</code> 指定）的請求，目的地一律是使用者自己輸入或匯入的網址。請求會帶出使用者在其中填寫的標頭、授權與 Body；這些內容由目的地的伺服器收到，開發者收不到。</li>
+      <li>外掛不會自行對任何網站發出請求，沒有檢查更新、回報錯誤、使用統計或其他背景連線；也沒有使用 CDN 或外部函式庫，所有程式碼都包在套件內，不從網路下載或執行遠端程式碼。</li>
+      <li>預設送出請求時不帶瀏覽器的 cookie；只有使用者在該請求的設定勾選「送出時帶瀏覽器 cookie」才會帶。</li>
+      <li>不蒐集、不販售、不出租資料，也不提供給第三方。</li>
+      <li>資料不用於廣告、行銷、使用者輪廓分析或信用評估。</li>
+      <li>本外掛沒有分析、追蹤或廣告程式碼。</li>
+    </ul>
+
+    <h2>5. 權限用途</h2>
+    <p>本外掛要求以下權限，每一項都只用於對應的功能：</p>
+    <ul>
+      <li><code>storage</code>、<code>unlimitedStorage</code>：把第 3 節所列資料存在瀏覽器本機。</li>
+      <li>所有網站（<code>&lt;all_urls&gt;</code>）：本外掛是 API 測試工具，使用者可輸入任意網址（內部系統、測試機、第三方 API 等），事先無法列出主機清單。需要此權限，才能從外掛頁面對任意網址送出請求並讀取回應（不受 CORS 限制）、讓 cookies 權限能讀寫任意網域的 cookie，並讓擷取與網址監看能涵蓋使用者要測試的網站。請求只會送到使用者自己輸入的網址。</li>
+      <li><code>cookies</code>：用於「Cookie 管理」視窗（依網域列出、新增、修改、刪除瀏覽器的 cookie，方便測試需要登入狀態的 API），以及回應區的 Cookies 分頁（顯示該請求網址目前的 cookie）。cookie 只在使用者自己的畫面上顯示與編輯，不會傳送給開發者或第三方。</li>
+      <li><code>webRequest</code>：只用於「擷取」功能。使用者按下頂列「擷取」後才開始監聽，把瀏覽器分頁發出的請求（方法、網址、請求標頭、表單內容）記錄成 History，讓使用者還原成請求重送；使用者按停止或關閉外掛頁面即停止監聽，下次開啟時預設為關閉。不記錄本外掛自己送的請求，記錄只存在使用者本機。本外掛只觀察，不封鎖也不修改這些請求。</li>
+      <li><code>declarativeNetRequest</code>：瀏覽器的 fetch 不允許直接設定 User-Agent、Origin、Referer、Cookie 等請求標頭。使用者在請求中填了這些標頭時，本外掛用暫時的 session 規則為該次請求設定標頭；規則只套用在本外掛自己送出的請求，請求完成後立即移除。本外掛不攔截、不封鎖、不改寫其他網頁的流量。</li>
+      <li><code>tabs</code>：(1) 點工具列圖示時，查詢是否已開啟 API Runner 分頁，有就切過去，沒有才新開；(2) Runner 的「開網頁並等待」步驟：由使用者設定網址後開啟新分頁，並只監看該分頁的網址變化，符合使用者設定的完成條件才繼續後面的請求。本外掛不讀取其他分頁的網址或內容，也不讀取該分頁的網頁內容。</li>
+    </ul>
+
+    <h2>6. 使用者腳本</h2>
+    <p>使用者可以在請求的「請求前」與「回應後」欄位自己撰寫 JavaScript（與 Postman 的腳本功能相同）。這些腳本是使用者自己輸入或匯入的內容，在與外掛主頁隔離、沒有 <code>chrome.*</code> 權限的沙盒頁面內，以 Web Worker 執行（無法建立 Worker 時改在沙盒頁內直接執行），並有逾時中止。腳本可以讀寫變數，也可以用 <code>pm.sendRequest</code> 請本外掛代送請求，目的地由腳本指定。本外掛不會從網路取得任何腳本來執行。使用者匯入他人提供的 Collection 時，其中的腳本也會依此方式執行，請只匯入信任來源的檔案。</p>
+
+    <h2>7. 使用者如何刪除資料</h2>
+    <p>以下畫面用語可能因版本不同而有出入，請以實際畫面為準。</p>
+    <ul>
+      <li>移除外掛：在 <code>chrome://extensions</code> 移除本外掛，Chrome 會一併移除外掛存放在瀏覽器裡的資料。</li>
+      <li>在外掛內刪除：可刪除單一或多個 Collection、資料夾、請求、回應範例、環境、全域變數、Runner 設定；History 可單筆刪除或「全部清除」。還原備份會取代目前全部資料。</li>
+      <li>Cookie：Cookie 是瀏覽器本身的資料。可用外掛的 Cookie 管理刪除單一 cookie 或某網域的 cookie，也可以在 Chrome 設定的「刪除瀏覽資料」或網站的 Cookie 設定中刪除。</li>
+      <li>匯出檔與備份：存放在使用者自己選擇的位置，請自行刪除。</li>
+    </ul>
+
+    <h2>8. 資料保留</h2>
+    <p>資料保留多久由使用者自己控制。本外掛沒有自動清除功能，資料會一直保留在瀏覽器本機，直到使用者依第 7 節刪除或移除外掛；唯一的上限是 History 最多保留最近 500 筆，超過時最舊的會被移除。</p>
+
+    <h2>9. 兒童</h2>
+    <p>本外掛是給開發與測試人員使用的工具，不是針對兒童設計，也不會刻意蒐集兒童的資料。</p>
+
+    <h2>10. 政策變更</h2>
+    <p>如果本政策有修改，會更新本頁內容並更改上方的生效日期。</p>
+
+    <h2>11. 聯絡方式</h2>
+    <p>對本政策有疑問，請聯絡：<span class="todo">loddyloce@gmail.com</span></p>
+  </section>
+
+  <hr>
+
+  <section lang="en" id="en">
+    <h1>Privacy Policy</h1>
+    <p class="note">Applies to: the Chrome extension "API Runner" (the "Extension")<br>Effective date: 2026-11-27</p>
+
+    <h2>1. Data the Extension handles</h2>
+    <p>All data handled by the Extension is content that the user enters, imports or configures, or content produced after the user uses a feature:</p>
+    <ul>
+      <li>Collections: folders, requests (URL, method, parameters, headers, authorization, body, scripts, descriptions) and response examples that the user chooses to save (status, headers, body).</li>
+      <li>Environment, global and collection variables, including variables the user marks as "secret". Secret values are also stored locally; they are only masked in on-screen tables, the console, code snippets and generated documentation.</li>
+      <li>History: a record of requests that were sent (method, URL, status, time, size, request content), up to 500 entries; response bodies are not stored. Browser requests recorded when the user presses "Capture" (method, URL, request headers, form or text body) are also kept here; the headers may include cookies or authorization values that the request carried.</li>
+      <li>Runner configurations: the requests to run, iterations, delay, and the content of any CSV or JSON data file the user attaches.</li>
+      <li>Responses and run results: responses are shown on screen and kept only in the memory of the current page; they are stored in a collection only when the user clicks "Save as example".</li>
+      <li>Cookies: what the user sees in the cookie manager or the response's Cookies tab are cookies stored by the browser itself. The Extension only reads them, and adds, edits or deletes them when the user does so; it does not keep a separate copy.</li>
+      <li>Settings and workspace: theme, sidebar width, the tabs currently open, the selected environment and similar interface state.</li>
+      <li>Backup and export files created when the user chooses to export or back up, saved where the user chooses.</li>
+    </ul>
+    <p>The Extension does not require an account and does not read the user's email address, name, contacts, browsing history or web page content, except when the user turns on "Capture" or uses the "open web page and wait" step, in which case request information or URLs are read as described in section 5.</p>
+
+    <h2>2. Purpose</h2>
+    <p>The data is used only to provide the Extension's own functions: composing and sending the requests the user sets up, organizing collections and variables, batch runs, showing responses and cookies, and import, export and backup.</p>
+
+    <h2>3. Where data is stored</h2>
+    <table>
+      <thead><tr><th>Location</th><th>Content</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>The user's browser (<code>chrome.storage.local</code>)</td><td>The collections, variables, history, Runner configurations, settings and workspace listed in section 1</td><td>All of the Extension's data is stored here. The Extension requests <code>unlimitedStorage</code> because large data can exceed the default quota. Data is stored in the user's Chrome profile in the ordinary way and is not separately encrypted by the Extension; on a shared computer, consider who can open your Chrome profile.</td></tr>
+        <tr><td>A location the user chooses</td><td>Backups, exports, saved response bodies, documentation, Runner results</td><td>Saved through the browser's download function and kept by the user. Backups and exports include secret variable values by default; environments, globals, collections and backups each also offer an export option without secret values.</td></tr>
+        <tr><td>The browser's own cookie store</td><td>Cookies of websites</td><td>This is the browser's own data, not the Extension's; the Extension reads or writes it only when the user acts.</td></tr>
+      </tbody>
+    </table>
+    <p>The Extension does not use Chrome Sync (<code>chrome.storage.sync</code>) or any cloud storage; data is not synced to other computers automatically.</p>
+
+    <h2>4. Network connections and the developer does not collect data</h2>
+    <ul>
+      <li>The developer runs no server. The Extension does not send data to the developer or to any third-party server.</li>
+      <li>The only network requests the Extension makes are the ones the user creates and sends (or runs in the Runner, or that the user's own script specifies with <code>pm.sendRequest</code>), and they go only to addresses the user enters or imports. A request carries the headers, authorization and body the user put in it; these are received by the destination server and not by the developer.</li>
+      <li>The Extension never contacts any site on its own: there are no update checks, error reports, usage statistics or other background connections. It uses no CDN or external library; all code is bundled in the package and no remote code is downloaded or executed.</li>
+      <li>By default, requests are sent without the browser's cookies; they are included only if the user ticks the "send browser cookies" option for that request.</li>
+      <li>Data is not collected, sold or rented, and is not provided to third parties.</li>
+      <li>Data is not used for advertising, marketing, user profiling or credit evaluation.</li>
+      <li>The Extension contains no analytics, tracking or advertising code.</li>
+    </ul>
+
+    <h2>5. What each permission is used for</h2>
+    <p>The Extension requests the following permissions, each used only for the matching feature:</p>
+    <ul>
+      <li><code>storage</code>, <code>unlimitedStorage</code>: to keep the data listed in section 3 in the browser.</li>
+      <li>All sites (<code>&lt;all_urls&gt;</code>): this is an API testing tool and users can enter any URL (internal systems, test servers, third-party APIs), so the hosts cannot be listed in advance. The permission is needed to send requests from the extension page to any URL and read the responses without CORS restrictions, to let the cookies permission read and write cookies for any domain, and to let request capture and tab URL watching cover the sites the user is testing. Requests are only sent to addresses the user enters.</li>
+      <li><code>cookies</code>: for the cookie manager (list, add, edit and delete browser cookies by domain, to test APIs that depend on a login state) and for the response's Cookies tab (shows the cookies currently stored for the request URL). Cookies are only shown and edited on the user's own screen and are not sent to the developer or any third party.</li>
+      <li><code>webRequest</code>: used only by the "Capture" feature. Listening starts only after the user presses "Capture" and records requests made by browser tabs (method, URL, request headers, form data) into History so the user can restore and resend them. Listening stops when the user presses Stop or closes the extension page, and the feature is off by default each time. Requests sent by the Extension itself are not recorded, and the records stay on the user's computer. The Extension only observes; it does not block or modify these requests.</li>
+      <li><code>declarativeNetRequest</code>: browser fetch cannot set request headers such as User-Agent, Origin, Referer and Cookie directly. When the user enters these headers in a request, the Extension uses a temporary session rule to set them for that request. The rule applies only to requests sent by the Extension itself and is removed as soon as the request finishes. Traffic of other web pages is not blocked, intercepted or modified.</li>
+      <li><code>tabs</code>: (1) when the toolbar icon is clicked, to look for an already open API Runner tab and switch to it instead of opening a duplicate; (2) for the Runner's "open web page and wait" step: a new tab is opened at the URL the user configured, and only that tab's URL changes are watched, so the next requests run once the user-defined completion condition is met. The Extension does not read the URL or content of other tabs, and does not read the page content of that tab.</li>
+    </ul>
+
+    <h2>6. User scripts</h2>
+    <p>Users can write their own JavaScript in a request's Pre-request and Post-response fields (the same feature as Postman scripts). These scripts are typed or imported by the user and run inside a sandbox page that is isolated from the extension's main page and has no <code>chrome.*</code> APIs, in a Web Worker (or, if a Worker cannot be created, directly in the sandbox page) with a timeout. Scripts can read and set variables, and can ask the Extension to send requests with <code>pm.sendRequest</code>, to destinations the script specifies. The Extension never fetches any script from the network to run. When the user imports a collection provided by someone else, scripts inside it run the same way, so please import files only from sources you trust.</p>
+
+    <h2>7. How to delete data</h2>
+    <p>Wording on screen may differ between versions; follow what is actually shown.</p>
+    <ul>
+      <li>Remove the Extension: remove it at <code>chrome://extensions</code>; Chrome also removes the data the Extension keeps in the browser.</li>
+      <li>Inside the Extension: you can delete collections, folders, requests, response examples, environments, global variables and Runner configurations; History entries can be deleted one by one or cleared all at once. Restoring a backup replaces all current data.</li>
+      <li>Cookies: cookies are the browser's own data. You can delete a single cookie or all cookies of a domain in the Extension's cookie manager, or delete them in Chrome's "Delete browsing data" or site cookie settings.</li>
+      <li>Export and backup files: they are stored where you chose; delete them yourself.</li>
+    </ul>
+
+    <h2>8. Data retention</h2>
+    <p>The user controls how long data is kept. The Extension has no automatic cleanup: data stays in the browser until the user deletes it as described in section 7 or removes the Extension. The only limit is that History keeps at most the latest 500 entries; older ones are removed beyond that.</p>
+
+    <h2>9. Children</h2>
+    <p>The Extension is a tool for developers and testers. It is not designed for children and does not knowingly collect data from children.</p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>If this policy changes, this page will be updated and the effective date above will be changed.</p>
+
+    <h2>11. Contact</h2>
+    <p>For questions about this policy, contact: <span class="todo">loddyloce@gmail.com</span></p>
+  </section>
+
+  <p style="margin-top:40px"><a href="index.html">回首頁 / Home</a></p>
+</main>
+</body>
+</html>

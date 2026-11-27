@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API Runner（Chrome 外掛）</title>
+<style>
+  body { margin: 0; background: #ffffff; color: #222222; font-family: -apple-system, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif; line-height: 1.7; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.6rem; margin: 0 0 8px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; border-bottom: 1px solid #dddddd; padding-bottom: 4px; }
+  a { color: #0b57d0; }
+  ul { padding-left: 1.4em; }
+  li { margin: 4px 0; }
+  code { background: #f3f3f3; padding: 0 3px; word-break: break-all; }
+  .note { color: #555555; font-size: 0.95rem; }
+  footer { margin-top: 40px; border-top: 1px solid #dddddd; padding-top: 12px; color: #555555; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>API Runner</h1>
+  <p class="note">Chrome 外掛（Chrome extension）</p>
+
+  <section lang="zh-Hant">
+    <h2>用途</h2>
+    <p>這是一個在 Chrome 裡測試 API 的外掛：編輯並送出 HTTP 請求、用 Collection 與環境變數整理常用請求，也能用 CSV 或 JSON 資料檔批次執行，不必另外安裝桌面程式。點工具列圖示會開啟（或切到已開啟的）一個全頁分頁，介面為繁體中文。</p>
+
+    <h2>主要功能</h2>
+    <ul>
+      <li>請求與回應：支援 GET、POST、PUT、PATCH、DELETE、HEAD、OPTIONS；可編輯網址參數、標頭、授權與 Body；回應顯示狀態碼、耗時、大小、標頭、Cookie 與 Console。</li>
+      <li>Code snippet：把目前請求轉成 cURL、fetch、PHP cURL 或 Python requests 程式碼。</li>
+      <li>請求前與回應後腳本：可寫 JavaScript（語法相容 Postman 的 pm.* 與 pm.test），在隔離的沙盒頁面中執行。</li>
+      <li>Collection、環境與變數：樹狀整理請求，支援環境變數、全域變數、Collection 變數與內建動態變數；變數可標為「機密」。</li>
+      <li>History：記錄送出過的請求，可還原成新分頁。</li>
+      <li>Runner 批次執行：勾選並排序請求，可設迭代次數與間隔，可掛資料檔，每一列跑一輪；流程中可插入「開網頁並等待」步驟。</li>
+      <li>匯入與匯出：Postman Collection、環境與全域變數、cURL 指令、OpenAPI／Swagger；匯出 Postman 格式、Markdown 或 HTML 說明文件；整包備份與還原。</li>
+      <li>Cookie 管理：依網域檢視、新增、修改、刪除瀏覽器的 cookie。</li>
+      <li>擷取：使用者按下「擷取」後，才記錄瀏覽器分頁發出的請求到 History；預設關閉。</li>
+    </ul>
+
+    <h2>資料存放方式</h2>
+    <p>所有資料只存放在使用者自己的瀏覽器本機（<code>chrome.storage.local</code>）。外掛送出的請求只會送到使用者自己輸入或匯入的網址；開發者沒有自己的伺服器，不蒐集使用者的資料，也沒有分析、追蹤或廣告程式碼。詳見<a href="privacy.html">隱私權政策</a>。</p>
+
+    <p><a href="privacy.html">隱私權政策（Privacy Policy）</a></p>
+  </section>
+
+  <section lang="en">
+    <h2>About (English)</h2>
+    <p>"API Runner" is a Chrome extension for testing APIs inside the browser: compose and send HTTP requests, organize them in collections with environment variables, and run them in batches from a CSV or JSON data file, with no desktop app to install. Clicking the toolbar icon opens (or switches to) a full-page tab. The interface is in Traditional Chinese.</p>
+    <p>Main features: request and response editing, code snippets (cURL, fetch, PHP cURL, Python requests), Postman-compatible pre-request and post-response scripts that run in an isolated sandbox page, collections, environments and variables (variables can be marked secret), request history, a batch Runner with an "open web page and wait" step, import and export (Postman, cURL, OpenAPI/Swagger, Markdown/HTML documentation, full backup), a cookie manager, and an optional request capture that is off by default.</p>
+    <p>All data is stored only in the user's own browser (<code>chrome.storage.local</code>). The extension sends requests only to the addresses the user enters or imports. The developer runs no server, does not collect user data, and the extension contains no analytics, tracking or advertising code. See the <a href="privacy.html">Privacy Policy</a>.</p>
+  </section>
+
+  <footer>
+    <a href="privacy.html">隱私權政策 / Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
